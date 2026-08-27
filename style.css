@@ -1,0 +1,17 @@
+html{
+    font-size: 18px;
+
+    background-color:aqua ;
+}
+
+.title{
+    font-size: x-large;
+    color: rgb(44, 43, 43);
+}
+
+.text{
+
+    color:white;
+    font-size: larger;
+    
+}
